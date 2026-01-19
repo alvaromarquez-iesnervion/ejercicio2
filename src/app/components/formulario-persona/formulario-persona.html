@@ -1,0 +1,43 @@
+<h2>Formulario persona</h2>
+
+<form [formGroup]="formulario">
+
+  <p>
+    <label>Nombre:</label>
+    <input type="text" formControlName="nombre">
+    <span *ngIf="(formulario.controls['nombre'].dirty || formulario.controls['nombre'].touched)
+      && formulario.controls['nombre'].errors?.['required']">
+      El nombre es obligatorio
+    </span>
+  </p>
+
+  <p>
+    <label>Apellidos:</label>
+    <input type="text" formControlName="apellidos">
+    <span *ngIf="(formulario.controls['apellidos'].dirty || formulario.controls['apellidos'].touched)
+      && formulario.controls['apellidos'].errors?.['required']">
+      Los apellidos son obligatorios
+    </span>
+  </p>
+
+  <p>
+    <label>Edad:</label>
+    <input type="number" formControlName="edad">
+    <span *ngIf="formulario.controls['edad'].touched && formulario.controls['edad'].invalid">
+      Edad inválida
+    </span>
+  </p>
+
+  <p>
+    <label>Email:</label>
+    <input type="email" formControlName="email">
+    <span *ngIf="formulario.controls['email'].touched && formulario.controls['email'].errors?.['email']">
+      Email incorrecto
+    </span>
+  </p>
+
+  <button type="button" (click)="saludar()">
+    Saludar
+  </button>
+
+</form>
