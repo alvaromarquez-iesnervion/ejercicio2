@@ -1,21 +1,23 @@
 <h2>Tabla de personas</h2>
 
-<table border="1">
-  <tr>
-    <th>Nombre</th>
-    <th>Apellidos</th>
-    <th>Edad</th>
-    <th>Email</th>
-  </tr>
+<table>
+  <thead>
+    <tr>
+      <th>Nombre</th>
+      <th>Apellidos</th>
+      <th>Edad</th>
+      <th>Email</th>
+    </tr>
+  </thead>
 
-  <tr *ngFor="let p of personas">
-    <td>{{ p.nombre }}</td>
-    <td>{{ p.apellidos }}</td>
-    <td>{{ p.edad }}</td>
-    <td>{{ p.email }}</td>
-  </tr>
+  <tbody>
+    <tr *ngFor="let p of personas">
+      <td>{{ p.nombre }}</td>
+      <td>{{ p.apellidos }}</td>
+      <td>{{ p.edad }}</td>
+      <td>{{ p.email }}</td>
+    </tr>
+  </tbody>
 </table>
-
-<br>
 
 <a routerLink="/formulario">➕ Añadir persona</a>

@@ -8,7 +8,8 @@ import { PersonasService, Persona } from '../../services/personas';
   selector: 'app-formulario-persona',
   standalone: true,
   imports: [CommonModule, ReactiveFormsModule],
-  templateUrl: './formulario-persona.html'
+  templateUrl: './formulario-persona.html',
+  styleUrls: ['./formulario-persona.css']
 })
 export class FormularioPersona implements OnInit {
 

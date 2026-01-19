@@ -7,7 +7,8 @@ import { PersonasService, Persona } from '../../services/personas';
   selector: 'app-tabla-personas',
   standalone: true,
   imports: [CommonModule, RouterLink],
-  templateUrl: './tabla-personas.html'
+  templateUrl: './tabla-personas.html',
+  styleUrls: ['./tabla-personas.css']
 })
 export class TablaPersonas {
 
